@@ -29,6 +29,7 @@
         /* 2. Base & Fundo Tecnológico Sutil */
         * {
             box-sizing: border-box;
+            line-height: 1.5;
         }
 
         body {
@@ -105,6 +106,26 @@
         .btn-secondary:hover {
             border-color: var(--text-secondary);
             background-color: var(--bg-surface-hover);
+        }
+
+        .botao-dev{
+            border: solid 1px;
+            width: 70%;
+            height: 50px;
+            background-color: #059669;
+            padding-left: 20px;
+            color: #F8FAFC;
+            border-radius: 10px;
+        }
+
+        .botao-prof{
+            border: solid 1px;
+            width: 70%;
+            height: 50px;
+            background-color: #F97316;
+            padding-left: 20px;
+            color: #090A0F;
+            border-radius: 10px;
         }
 
         /* 5. Cards & Superfícies Tech */
